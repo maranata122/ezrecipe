@@ -3,6 +3,34 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import { library } from '@fortawesome/fontawesome-svg-core';
+
+import {
+  faYoutube,
+  faXTwitter,
+  faFacebookF,
+} from '@fortawesome/free-brands-svg-icons';
+
+import {
+  faBars,
+  faTimes,
+  faMagnifyingGlass,
+  faSpinner,
+  faStarHalfAlt,
+  faStar,
+} from '@fortawesome/free-solid-svg-icons';
+
+library.add(
+  faYoutube,
+  faXTwitter,
+  faFacebookF,
+  faBars,
+  faTimes,
+  faMagnifyingGlass,
+  faSpinner,
+  faStarHalfAlt,
+  faStar
+);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
