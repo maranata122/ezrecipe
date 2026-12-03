@@ -74,7 +74,7 @@ function Login() {
       {loading && (
         <div className="loading-overlay">
           <div className="loading-spinner"></div>
-          <p className="loading-text">signinsdg in...</p>
+          <p className="loading-text">signing in...</p>
         </div>
       )}
       <div className="login-page">

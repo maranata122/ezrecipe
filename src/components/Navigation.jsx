@@ -4,17 +4,18 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Link } from 'react-router-dom';
 import SignoutNav from './SignoutNav';
 import RecipeinfoNav from './RecipeinfoNav';
+import MenuBar from './MenuBar';
 
 function Navigation() {
-  function openMenu() {
-    document.body.classList.add('menu--open');
-  }
+  const [isSignedIn, setIsSignedIn] = React.useState(false);
+  const [userName, setUserName] = React.useState('');
+  const diplaySingnoutNav = isSignedIn ? (
+    <SignoutNav userName={userName} />
+  ) : null;
 
-  function closeMenu() {
-    document.body.classList.remove('menu--open');
-  }
   return (
     <div>
+      {diplaySingnoutNav}
       <section id="navigation">
         <nav>
           <div className="logo">
@@ -25,26 +26,8 @@ function Navigation() {
             />
             <h1 className="logo__text">Ez Recipe</h1>
           </div>
-          <button className="btn__menu" onClick={openMenu}>
-            <FontAwesomeIcon icon="bars" />
-          </button>
-          <div className="menu__backdrop">
-            <button className="btn__menu btn__menu--close" onClick={closeMenu}>
-              <FontAwesomeIcon icon="times" />
-            </button>
-            <ul className="menu__links">
-              <li className="menu__list">
-                <Link to="/recipes" className="menu__link">
-                  Recipes
-                </Link>
-              </li>
-              <li className="menu__list">
-                <Link to="/login" className="menu__link anchor__link--login">
-                  Login
-                </Link>
-              </li>
-            </ul>
-          </div>
+          <MenuBar />
+
           <ul className="anchor__link--list">
             <li className="anchor__links">
               <Link

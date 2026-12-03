@@ -1,7 +1,7 @@
-import React from 'react'
+import React from 'react';
 import { Link } from 'react-router-dom';
 import Logo from '../assets/chef-ok-okay-sign-cartoon-600nw-2345121787.webp';
-
+import MenuBar from './MenuBar';
 
 function SignupNav() {
   return (
@@ -15,6 +15,7 @@ function SignupNav() {
           />
           <h1 className="logo__text">Ez Recipe</h1>
         </div>
+        <MenuBar />
 
         <ul className="anchor__link--list">
           <li>

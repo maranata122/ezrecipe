@@ -59,6 +59,9 @@ function Signup() {
       setName('');
       setEmail('');
       setPassword('');
+      setTimeout(() => {
+        window.location.href = '/login';
+      }, 1000);
     } catch (error) {
       console.error('Firebase error:', error);
 

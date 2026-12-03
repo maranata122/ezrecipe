@@ -144,6 +144,10 @@ nav {
   color: white;
   font-size: 40px;
 }
+.menu__link--logout {
+  background-color: transparent;
+  border: none;
+}
 
 .btn__menu--close {
   position: absolute;
